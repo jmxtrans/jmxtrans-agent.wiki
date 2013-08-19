@@ -26,7 +26,7 @@ ObjectName property values are escaped with the following rules:
 
 Configuration:
 
-```
+```xml
 <query objectName="Catalina:type=DataSource,context=/,host=localhost,class=javax.sql.DataSource,name=*" 
    attribute="numActive" resultAlias="tomcat.datasource.%name%.numActive" />
 ```
