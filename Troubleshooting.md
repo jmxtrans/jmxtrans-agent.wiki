@@ -1,5 +1,12 @@
 # Troubleshooting JmxtransAgent
 
+## JmxtransAgent does not collect the metrics of my mbeans
+
+JmxtransAgent will not see your mbeans if they are not declared in the Platform MBean Server (`ManagementFactory.getPlatformMBeanServer()`). Enabling JmxtransAgent Diagnostic Info (see below) will help listing all the mbeans of the Platform MBean Server.
+
+## Enabling JmxtransAgent Diagnostic info
+
+
 Since jmxtrans-agent 1.9
 
 Enable diagnostic info with `-Dorg.jmxtrans.agent.JmxTransAgent.diagnostic=true`.
