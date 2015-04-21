@@ -11,33 +11,35 @@ Since jmxtrans-agent 1.9
 
 Enable diagnostic info with `-Dorg.jmxtrans.agent.JmxTransAgent.diagnostic=true`.
 
+Every 30 seconds, the diagnostic infos are dumped in stdout.
+
 Sample of diagnostic info outputted in stdout:
 
 ```
-[jmxtrans-agent] JMXTRANS-AGENT DIAGNOSTIC INFO
-[jmxtrans-agent] Logger level: INFO
-[jmxtrans-agent] ManagementFactory.getPlatformMBeanServer().queryMBeans(null, null)
-[jmxtrans-agent]        JMImplementation:type=MBeanServerDelegate
-[jmxtrans-agent]        com.sun.management:type=DiagnosticCommand
-[jmxtrans-agent]        com.sun.management:type=HotSpotDiagnostic
-[jmxtrans-agent]        java.lang:type=ClassLoading
-[jmxtrans-agent]        java.lang:type=Compilation
-[jmxtrans-agent]        java.lang:type=GarbageCollector,name=PS MarkSweep
-[jmxtrans-agent]        java.lang:type=GarbageCollector,name=PS Scavenge
-[jmxtrans-agent]        java.lang:type=Memory
-[jmxtrans-agent]        java.lang:type=MemoryManager,name=CodeCacheManager
-[jmxtrans-agent]        java.lang:type=MemoryManager,name=Metaspace Manager
-[jmxtrans-agent]        java.lang:type=MemoryPool,name=Code Cache
-[jmxtrans-agent]        java.lang:type=MemoryPool,name=Compressed Class Space
-[jmxtrans-agent]        java.lang:type=MemoryPool,name=Metaspace
-[jmxtrans-agent]        java.lang:type=MemoryPool,name=PS Eden Space
-[jmxtrans-agent]        java.lang:type=MemoryPool,name=PS Old Gen
-[jmxtrans-agent]        java.lang:type=MemoryPool,name=PS Survivor Space
-[jmxtrans-agent]        java.lang:type=OperatingSystem
-[jmxtrans-agent]        java.lang:type=Runtime
-[jmxtrans-agent]        java.lang:type=Threading
-[jmxtrans-agent]        java.nio:type=BufferPool,name=direct
-[jmxtrans-agent]        java.nio:type=BufferPool,name=mapped
-[jmxtrans-agent]        java.util.logging:type=Logging
-[jmxtrans-agent] ENF OF JMXTRANS-AGENT DIAGNOSING INFO
+2015-04-21 09:23:23.041 [jmxtrans-agent] JMXTRANS-AGENT DIAGNOSTIC INFO
+2015-04-21 09:23:23.041 [jmxtrans-agent] Logger level: INFO
+2015-04-21 09:23:23.041 [jmxtrans-agent] ManagementFactory.getPlatformMBeanServer().queryMBeans(null, null)
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	JMImplementation:type=MBeanServerDelegate
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	com.sun.management:type=DiagnosticCommand
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	com.sun.management:type=HotSpotDiagnostic
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=ClassLoading
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=Compilation
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=GarbageCollector,name=PS MarkSweep
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=GarbageCollector,name=PS Scavenge
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=Memory
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryManager,name=CodeCacheManager
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryManager,name=Metaspace Manager
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryPool,name=Code Cache
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryPool,name=Compressed Class Space
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryPool,name=Metaspace
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryPool,name=PS Eden Space
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryPool,name=PS Old Gen
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=MemoryPool,name=PS Survivor Space
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=OperatingSystem
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=Runtime
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.lang:type=Threading
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.nio:type=BufferPool,name=direct
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.nio:type=BufferPool,name=mapped
+2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.util.logging:type=Logging
+2015-04-21 09:23:23.041 [jmxtrans-agent] ENF OF JMXTRANS-AGENT DIAGNOSING INFO
 ```
