@@ -11,7 +11,7 @@ Since jmxtrans-agent 1.9
 
 Enable diagnostic info with `-Dorg.jmxtrans.agent.JmxTransAgent.diagnostic=true`.
 
-Every 30 seconds, the diagnostic infos are dumped in stdout.
+Every 30 seconds, the diagnostic infos are dumped in stdout. To stop the disgnostic thread, set `JmxtransAgent.DIAGNOSTIC` to `false`.
 
 Sample of diagnostic info outputted in stdout:
 
