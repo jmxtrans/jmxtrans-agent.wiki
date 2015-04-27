@@ -42,4 +42,8 @@ Sample of diagnostic info outputted in stdout:
 2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.nio:type=BufferPool,name=mapped
 2015-04-21 09:23:23.041 [jmxtrans-agent] 	java.util.logging:type=Logging
 2015-04-21 09:23:23.041 [jmxtrans-agent] ENF OF JMXTRANS-AGENT DIAGNOSING INFO
+
+...
+
+<<dump every 30 seconds>>
 ```
