@@ -3,12 +3,13 @@ jmxtrans-agent uses an expression language based on property placeholders (e.g. 
 
 # Property placeholders
 
-jmxtrans-agent supports property placeholders with the `{prop-name[:default-value]}` syntax. 
+jmxtrans-agent supports property placeholders with the `${prop-name[:default-value]}` syntax. 
 
 The `default-value` is optional. An exception is raised if no default value is defined and the property placeholder is not found.
 
-Environment variables are looked-up in the following order:
+Properties are looked-up in the following order:
 
+1. If specified by the system property `-Djmxtrans.agent.properties.file=<fileOrUrl>`, properties are looked up in the specified properties file. The properties file follows the format of files that `java.util.Properties` can load. (supported from version 1.2.3)
 1. JVM system properties (```System.getProperty("graphite.host")```)
 1. JVM environment variables (```System.getenv("graphite.host")```)
 1. JVM environment variables after a "to-upper-case + dot-to-underscore" transformation (```System.getenv("GRAPHITE_HOST")```)
