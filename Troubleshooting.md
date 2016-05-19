@@ -47,3 +47,14 @@ Sample of diagnostic info outputted in stdout:
 
 <<dump every 30 seconds>>
 ```
+
+
+## Enabling logs
+
+jmxtrans-agent has its own logging framework to not interfere with java.util.logging (this creates problems with wildfly), the messages are outputted in `stdout`.
+
+You can enable jmxtrans-agent logs using the `org.jmxtrans.agent.util.logging.Logger.level` system property, the valid values are `TRACE`, `FINEST`, `FINER`, `FINE`, `DEBUG`, `INFO`, `WARNING`, `WARN`, `SEVERE`.
+
+```
+-Dorg.jmxtrans.agent.util.logging.Logger.level=TRACE
+```
